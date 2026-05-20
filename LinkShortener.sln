@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{72542150-E8CE-4968-85FC-D01559C03F6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkShortener.Domain", "src\LinkShortener.Domain\LinkShortener.Domain.csproj", "{B4606437-EE21-4220-8E45-6E01DAEE633B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkShortener.Application", "src\LinkShortener.Application\LinkShortener.Application.csproj", "{C1597D2E-9D33-495F-BA77-32042B9F9A1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkShortener.Infrastructure", "src\LinkShortener.Infrastructure\LinkShortener.Infrastructure.csproj", "{5E2968B6-91F6-4CEC-B421-3770A02F8506}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkShortener.API", "src\LinkShortener.API\LinkShortener.API.csproj", "{E28D71D7-046A-48BF-BD27-73351E24A957}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkShortener.Tests", "src\LinkShortener.Tests\LinkShortener.Tests.csproj", "{D3DD7360-75C2-4EF5-95BB-5BF8342799F3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4606437-EE21-4220-8E45-6E01DAEE633B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4606437-EE21-4220-8E45-6E01DAEE633B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4606437-EE21-4220-8E45-6E01DAEE633B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4606437-EE21-4220-8E45-6E01DAEE633B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1597D2E-9D33-495F-BA77-32042B9F9A1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1597D2E-9D33-495F-BA77-32042B9F9A1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1597D2E-9D33-495F-BA77-32042B9F9A1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1597D2E-9D33-495F-BA77-32042B9F9A1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E2968B6-91F6-4CEC-B421-3770A02F8506}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E2968B6-91F6-4CEC-B421-3770A02F8506}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E2968B6-91F6-4CEC-B421-3770A02F8506}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E2968B6-91F6-4CEC-B421-3770A02F8506}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E28D71D7-046A-48BF-BD27-73351E24A957}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E28D71D7-046A-48BF-BD27-73351E24A957}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E28D71D7-046A-48BF-BD27-73351E24A957}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E28D71D7-046A-48BF-BD27-73351E24A957}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3DD7360-75C2-4EF5-95BB-5BF8342799F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3DD7360-75C2-4EF5-95BB-5BF8342799F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3DD7360-75C2-4EF5-95BB-5BF8342799F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3DD7360-75C2-4EF5-95BB-5BF8342799F3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B4606437-EE21-4220-8E45-6E01DAEE633B} = {72542150-E8CE-4968-85FC-D01559C03F6B}
+		{C1597D2E-9D33-495F-BA77-32042B9F9A1D} = {72542150-E8CE-4968-85FC-D01559C03F6B}
+		{5E2968B6-91F6-4CEC-B421-3770A02F8506} = {72542150-E8CE-4968-85FC-D01559C03F6B}
+		{E28D71D7-046A-48BF-BD27-73351E24A957} = {72542150-E8CE-4968-85FC-D01559C03F6B}
+		{D3DD7360-75C2-4EF5-95BB-5BF8342799F3} = {72542150-E8CE-4968-85FC-D01559C03F6B}
+	EndGlobalSection
+EndGlobal

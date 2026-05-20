@@ -1,0 +1,43 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.userosscache
+*.suo
+
+# Test results
+[Tt]est[Rr]esult*/
+
+# Environment / secrets
+.env
+.env.local
+*.env.local
+appsettings.Development.local.json
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml

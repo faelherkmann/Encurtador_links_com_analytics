@@ -1,0 +1,24 @@
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/.idea/
+
+# Source control
+.git/
+.gitignore
+.gitattributes
+
+# Local env
+.env
+*.env.local
+
+# Docs/screenshots não entram no build
+docs/
+
+# Tests results
+**/TestResults/
+
+# OS
+.DS_Store
+Thumbs.db

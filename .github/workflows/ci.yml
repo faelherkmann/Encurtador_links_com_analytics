@@ -1,0 +1,30 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    name: Build & Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+
+      - name: Restore
+        run: dotnet restore LinkShortener.sln
+
+      - name: Build
+        run: dotnet build LinkShortener.sln --no-restore --configuration Release
+
+      - name: Test
+        run: dotnet test LinkShortener.sln --no-build --configuration Release --verbosity normal
