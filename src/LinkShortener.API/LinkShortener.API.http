@@ -1,6 +1,96 @@
-@LinkShortener.API_HostAddress = http://localhost:5113
+@host = http://localhost:5113
 
-GET {{LinkShortener.API_HostAddress}}/weatherforecast/
-Accept: application/json
+# Substitua estes valores pelos da resposta do POST /api/auth/login
+@accessToken = paste-your-access-token-here
+@refreshToken = paste-your-refresh-token-here
 
-###
+# Substitua pelo id retornado em POST /api/links
+@linkId = paste-link-id-here
+# Substitua pelo shortCode retornado em POST /api/links
+@shortCode = paste-short-code-here
+
+### ─────────────────────────────────────────────
+### Health check (sem auth)
+### ─────────────────────────────────────────────
+GET {{host}}/health
+
+### ─────────────────────────────────────────────
+### 1. Auth — Register
+### ─────────────────────────────────────────────
+POST {{host}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "demo@example.com",
+  "password": "senha12345"
+}
+
+### 2. Auth — Login
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "demo@example.com",
+  "password": "senha12345"
+}
+
+### 3. Auth — Refresh (rotaciona o token)
+POST {{host}}/api/auth/refresh
+Content-Type: application/json
+
+{
+  "refreshToken": "{{refreshToken}}"
+}
+
+### ─────────────────────────────────────────────
+### Links (autenticado)
+### ─────────────────────────────────────────────
+### 4. Criar link curto
+POST {{host}}/api/links
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "originalUrl": "https://github.com/faelherkmann"
+}
+
+### 5. Listar meus links
+GET {{host}}/api/links
+Authorization: Bearer {{accessToken}}
+
+### 6. Analytics de um link específico
+GET {{host}}/api/links/{{linkId}}/analytics?days=30
+Authorization: Bearer {{accessToken}}
+
+### 7. QR Code (PNG) de um link
+GET {{host}}/api/links/{{linkId}}/qrcode?pixelsPerModule=20
+Authorization: Bearer {{accessToken}}
+
+### ─────────────────────────────────────────────
+### Redirect (público — registra o clique + analytics)
+### ─────────────────────────────────────────────
+### 8. Redirecionar via short code
+GET {{host}}/{{shortCode}}
+
+### ─────────────────────────────────────────────
+### Dashboard (autenticado)
+### ─────────────────────────────────────────────
+### 9. Resumo: totais e cliques recentes
+GET {{host}}/api/dashboard/summary
+Authorization: Bearer {{accessToken}}
+
+### 10. Cliques por dia (série temporal)
+GET {{host}}/api/dashboard/clicks-per-day?days=30
+Authorization: Bearer {{accessToken}}
+
+### 11. Top links mais clicados
+GET {{host}}/api/dashboard/top-links?take=10
+Authorization: Bearer {{accessToken}}
+
+### 12. Distribuição por navegador
+GET {{host}}/api/dashboard/browsers
+Authorization: Bearer {{accessToken}}
+
+### 13. Top países (precisa do BackgroundService já ter enriquecido)
+GET {{host}}/api/dashboard/top-countries?take=10
+Authorization: Bearer {{accessToken}}

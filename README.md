@@ -2,8 +2,7 @@
 
 > Encurtador de links com autenticação JWT, dashboard de analytics e enrichment geográfico assíncrono. Construído em ASP.NET Core 8 seguindo Clean Architecture.
 
-<!-- Substituir USUARIO/REPO pelo seu user e nome do repo no GitHub -->
-[![CI](https://github.com/USUARIO/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/USUARIO/REPO/actions/workflows/ci.yml)
+[![CI](https://github.com/faelherkmann/Encurtador_links_com_analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/faelherkmann/Encurtador_links_com_analytics/actions/workflows/ci.yml)
 ![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
 ![License](https://img.shields.io/badge/license-MIT-green)
 

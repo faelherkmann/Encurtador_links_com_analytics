@@ -41,3 +41,6 @@ desktop.ini
 coverage/
 *.coverage
 *.coveragexml
+
+# Claude Code tooling (privado, não vai pro repo)
+CLAUDE.md
